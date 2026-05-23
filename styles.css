@@ -6,7 +6,7 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
     background-color: #f5f7fb; /* color de fondo muy suave */
     color: #1f2937; /* texto oscuro y fácil de leer */
   }
