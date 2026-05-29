@@ -16,5 +16,35 @@
     "identificacion": "1234567",
     "candidato": "gabriel",
     "fecha": "2026-05-27T04:29:56.728Z"
+  },
+  {
+    "id": 1780010657946,
+    "identificacion": "123456745",
+    "candidato": "Daniela",
+    "fecha": "2026-05-28T23:24:17.946Z"
+  },
+  {
+    "id": 1780011520483,
+    "identificacion": "3214567",
+    "candidato": "Fabio",
+    "fecha": "2026-05-28T23:38:40.483Z"
+  },
+  {
+    "id": 1780011533134,
+    "identificacion": "90123456",
+    "candidato": "Pikachu",
+    "fecha": "2026-05-28T23:38:53.134Z"
+  },
+  {
+    "id": 1780011556412,
+    "identificacion": "109876543",
+    "candidato": "Daniela",
+    "fecha": "2026-05-28T23:39:16.412Z"
+  },
+  {
+    "id": 1780011572363,
+    "identificacion": "234567890",
+    "candidato": "Daniela",
+    "fecha": "2026-05-28T23:39:32.363Z"
   }
 ]
